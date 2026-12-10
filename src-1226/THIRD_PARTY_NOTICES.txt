@@ -1,0 +1,13 @@
+THIRD-PARTY COMPONENTS
+
+The December 2026 source snapshot includes embedded KaTeX CSS and font files,
+and PT Sans font files.
+
+- KaTeX: MIT License — https://github.com/KaTeX/KaTeX/blob/main/LICENSE
+- PT Sans (PT Sans project/font files): SIL Open Font License 1.1.
+  See the font project metadata and license:
+  https://github.com/fontsource/font-files
+
+These third-party components remain subject to their own licenses. The project
+licenses in LICENSE-CODE.txt and LICENSE-MEDIA.txt do not replace or override
+third-party licenses.
